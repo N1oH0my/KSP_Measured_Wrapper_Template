@@ -1,0 +1,9 @@
+# Project exclude paths
+/.gradle/
+/annotations/build/
+/annotations/build/classes/kotlin/main/
+/build/
+/main-project/build/
+/main-project/build/classes/kotlin/main/
+/processor/build/
+/processor/build/classes/kotlin/main/
